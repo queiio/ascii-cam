@@ -1,0 +1,24 @@
+{
+  "name": "ascii-cam",
+  "version": "0.1.0",
+  "description": "Turn your webcam into live ASCII art in the browser. Pure client-side.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ascii",
+    "webcam",
+    "canvas",
+    "vite",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "vite": "^5.4.0"
+  }
+}

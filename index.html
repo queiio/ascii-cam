@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ascii-cam</title>
+  </head>
+  <body>
+    <h1>ascii-cam</h1>
+    <p class="hint">your webcam, rendered as live ASCII art. nothing leaves the page.</p>
+    <div class="controls">
+      <button id="start">start</button>
+      <label>
+        columns
+        <input id="columns" type="number" min="20" max="240" step="2" value="120" />
+      </label>
+      <label>
+        ramp
+        <select id="ramp">
+          <option value="classic">classic</option>
+          <option value="dense" selected>dense</option>
+          <option value="blocks">blocks</option>
+          <option value="binary">binary</option>
+        </select>
+      </label>
+      <label><input id="invert" type="checkbox" /> invert</label>
+      <label><input id="mirror" type="checkbox" checked /> mirror</label>
+      <span id="status"></span>
+    </div>
+    <pre id="out"></pre>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
